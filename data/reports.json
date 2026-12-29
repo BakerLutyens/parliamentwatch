@@ -2126,6 +2126,21 @@
     {
       "committee": "energy",
       "committee_name": "Energy",
+      "report_number": 15,
+      "title": "Report on action taken by the Government on observations/recommendations contained in the Tenth Report (18th Lok Sabha) on the subject ‘Performance Evaluation of Solar Power Projects in the Country’.",
+      "presented_in_ls": "29-Dec-2026",
+      "laid_in_rs": "29-Dec-2026",
+      "presented_to_speaker": null,
+      "date_of_presentation": null,
+      "date_of_adoption": null,
+      "pdf_url": "https://sansad.in/getFile/app/lsscommittee/Energy/18_Energy_15.pdf?source=app",
+      "pdf_url_hindi": "https://sansad.in/getFile/app/committee_hindi/Energy/18_Energy_15(hindi).pdf?source=app",
+      "lok_sabha": 18,
+      "house": "L"
+    },
+    {
+      "committee": "energy",
+      "committee_name": "Energy",
       "report_number": 14,
       "title": "Report on Action Taken by the Government on Observations/Recommendations contained in the Eleventh Report \"Demands for Grants (2026-27) of the Ministry of Power\".",
       "presented_in_ls": "03-Dec-2026",
@@ -2607,6 +2622,21 @@
     }
   ],
   "finance": [
+    {
+      "committee": "finance",
+      "committee_name": "Finance",
+      "report_number": 46,
+      "title": "A Study on Virtual Digital Assets (VDAs) and Way Forward",
+      "presented_in_ls": "29-Dec-2026",
+      "laid_in_rs": "29-Dec-2026",
+      "presented_to_speaker": null,
+      "date_of_presentation": null,
+      "date_of_adoption": null,
+      "pdf_url": "https://sansad.in/getFile/app/lsscommittee/Finance/18_Finance_46.pdf?source=app",
+      "pdf_url_hindi": "https://sansad.in/getFile/app/committee_hindi/Finance/18_Finance_46(hindi).pdf?source=app",
+      "lok_sabha": 18,
+      "house": "L"
+    },
     {
       "committee": "finance",
       "committee_name": "Finance",
@@ -4764,6 +4794,36 @@
     }
   ],
   "rural_development": [
+    {
+      "committee": "rural_development",
+      "committee_name": "Rural Development and Panchayati Raj",
+      "report_number": 46,
+      "title": "Action taken on the recommendations contained in the Fortieth Report on “Rural Skilling and Migration: Impact Study of Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY), Deendayal Antyodaya Yojna-National Rural Livelihoods Mission (DAY-NRLM) and Rural Self Employment Training Institutes (RSETIS)” (2025-26) of the Ministry of Rural Development (Department of Rural Development)",
+      "presented_in_ls": "29-Dec-2026",
+      "laid_in_rs": "29-Dec-2026",
+      "presented_to_speaker": null,
+      "date_of_presentation": null,
+      "date_of_adoption": null,
+      "pdf_url": "https://sansad.in/getFile/app/lsscommittee/Rural Development and Panchayati Raj/18_Rural_Development_and_Panchayati_Raj_46.pdf?source=app",
+      "pdf_url_hindi": "https://sansad.in/getFile/app/committee_hindi/Rural Development and Panchayati Raj/18_Rural_Development_and_Panchayati_Raj_46(hindi).pdf?source=app",
+      "lok_sabha": 18,
+      "house": "L"
+    },
+    {
+      "committee": "rural_development",
+      "committee_name": "Rural Development and Panchayati Raj",
+      "report_number": 45,
+      "title": "Action taken on the recommendations contained in the 35th Report (Eighteenth Lok Sabha) on 'Effectiveness of the Implementation of Constitution 73rd Amendment Act with Special Reference to Coordination in Three-Tier System of Panchayat’ (2025-26) pertaining to the Ministry of Panchayati Raj'",
+      "presented_in_ls": "29-Dec-2026",
+      "laid_in_rs": "29-Dec-2026",
+      "presented_to_speaker": null,
+      "date_of_presentation": null,
+      "date_of_adoption": null,
+      "pdf_url": "https://sansad.in/getFile/app/lsscommittee/Rural Development and Panchayati Raj/18_Rural_Development_and_Panchayati_Raj_45.pdf?source=app",
+      "pdf_url_hindi": "https://sansad.in/getFile/app/committee_hindi/Rural Development and Panchayati Raj/18_Rural_Development_and_Panchayati_Raj_45(hindi).pdf?source=app",
+      "lok_sabha": 18,
+      "house": "L"
+    },
     {
       "committee": "rural_development",
       "committee_name": "Rural Development and Panchayati Raj",
